@@ -6,8 +6,7 @@ A modern, responsive and clean personal portfolio website built using **HTML5** 
 
 ## 🚀 Live Demo
 
-🔗 **Website:** https://arpita-gudsariya.github.io/CODSOFT_TASK1_Portfolio/
-
+🔗 **Website:** https://arpita-gudsariya.github.io/Personal-Portfolio/
 ---
 
 ## 📸 Portfolio Preview
